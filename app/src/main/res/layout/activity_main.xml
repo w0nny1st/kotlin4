@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#f5f5f5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📚 Задание 1: Библиотека с делегированием"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/btnTask1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Демо делегирования"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/tvTask1Output"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Нажмите кнопку для демонстрации..."
+            android:textSize="12sp"
+            android:background="#ffffff"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🏭 Задание 2: Склад с ленивой загрузкой"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/btnTask2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Демо ленивой загрузки"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/tvTask2Output"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Нажмите кнопку для демонстрации..."
+            android:textSize="12sp"
+            android:background="#ffffff"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🗄️ Задание 3: Room + KSP"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/btnTask3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Информация о Room"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/btnAddBook"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Добавить книгу в Room"
+            android:layout_marginBottom="4dp"/>
+
+        <Button
+            android:id="@+id/btnShowBooks"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Показать книги из Room"
+            android:layout_marginBottom="4dp"/>
+
+        <Button
+            android:id="@+id/btnClearBooks"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Очистить книги в Room"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/tvRoomStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Статус Room: Не инициализирован"
+            android:textSize="12sp"
+            android:background="#e8f5e8"
+            android:padding="8dp"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/tvTask3Output"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Нажмите кнопку для демонстрации..."
+            android:textSize="12sp"
+            android:background="#ffffff"
+            android:padding="12dp"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/tvRoomOutput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Данные из Room появятся здесь..."
+            android:textSize="11sp"
+            android:background="#f0f8ff"
+            android:padding="12dp"/>
+
+    </LinearLayout>
+</ScrollView>
